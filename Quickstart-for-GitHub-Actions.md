@@ -11,7 +11,7 @@ node.js AutoStartCI:
 * When it will run: every 5 minutes
 * When it last failed: March 9, 2026
 
-Coverage Windows
+node.js Coverage Windows:
 * Coverage Types: Statement, Branch, Functions, Line
 * Coverage Percent: 92.94%
 
