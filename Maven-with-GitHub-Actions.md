@@ -9,4 +9,4 @@
 
 * I later reverted the change to a simple push activation to avoid constant running of the workflow.
 
-6. Choice Board: Status Badge
+6. Choice Board: Status Badge found on README.md
