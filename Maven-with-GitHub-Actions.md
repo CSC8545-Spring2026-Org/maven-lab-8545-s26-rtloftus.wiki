@@ -7,4 +7,4 @@
 
 <img width="1976" height="400" alt="image" src="https://github.com/user-attachments/assets/17b3fcce-a419-4501-92c5-5eaaf642dee6" />
 
-I later reverted the change to a simple push activation to avoid constant running of the workflow.
+* I later reverted the change to a simple push activation to avoid constant running of the workflow.
